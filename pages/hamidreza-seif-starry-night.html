@@ -107,7 +107,7 @@ footer{padding:28px 0 0;color:#7d6746;font-size:11px;display:flex;justify-conten
   introCopy.style.opacity=String(clamp((progress-.28)/.38));
   introCopy.style.transform='translateY('+(35*(1-clamp((progress-.28)/.38)))+'px)';
   chapters.forEach(section=>{
-   const r=section.getBoundingClientRect(), p=clamp((vh-r.top)/(section.offsetHeight));
+   const r=section.getBoundingClientRect(), p=clamp((-r.top)/(section.offsetHeight-vh));
    const image=section.querySelector('img'), copy=section.querySelector('.chapter-copy');
    const reveal=clamp((p-.16)/.52);
    image.style.opacity=String(1-reveal);
