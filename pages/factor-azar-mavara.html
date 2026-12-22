@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#fffefa;--ink:#202a35;--muted:#7d8790;--line:#e8e5dc;--accent:#b66e42;--accent-soft:#f7eee7;--outer:#e9e7e1}
+:root{--paper:#fffefa;--ink:#202a35;--muted:#7d8790;--line:#e8e5dc;--accent:#b66e42;--accent-soft:#f7eee7;--outer:#dfe3e8}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink)}
-body{background:var(--outer);display:flex;align-items:center;justify-content:center;padding:22px}
-.sheet{position:relative;width:min(790px,100%);min-height:940px;background:var(--paper);padding:46px 58px 34px;box-shadow:0 18px 55px #34332b18;overflow:hidden}
-.sheet:before,.sheet:after{content:"";position:absolute;top:0;bottom:0;width:18px;background:radial-gradient(circle at 50% 10px,var(--outer) 0 5px,transparent 5.7px) 0 0/18px 20px repeat-y}
-.sheet:before{right:0}.sheet:after{left:0}
+body{background:var(--outer);display:flex;align-items:center;justify-content:center;min-height:100svh;padding:12px}
+.sheet{position:relative;width:min(790px,100%);min-height:0;background:var(--paper);padding:30px 58px 26px;box-shadow:0 14px 42px #252d381c;overflow:hidden}
+.sheet:before{content:"";position:absolute;top:15%;bottom:15%;left:18px;width:14px;background:radial-gradient(circle at 50% 7px,var(--outer) 0 5px,transparent 5.8px) 0 0/14px 72px repeat-y;pointer-events:none}
+.sheet:after{content:"";position:absolute;top:0;bottom:0;left:0;width:1px;background:#e9e6df}
 .topline{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px}
 .mark{width:42px;height:42px;border-radius:13px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:22px;font-weight:900}
@@ -24,7 +24,7 @@ body{background:var(--outer);display:flex;align-items:center;justify-content:cen
 .datebox{text-align:left;direction:ltr}
 .datebox small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.5px}
 .datebox strong{font-size:14px;font-weight:800;letter-spacing:.7px}
-.hero{padding:34px 0 25px}
+.hero{padding:23px 0 18px}
 .kicker{font-size:10px;color:var(--accent);font-weight:800;letter-spacing:.5px}
 h1{font-size:28px;line-height:1.45;margin:7px 0 5px;font-weight:900;letter-spacing:-.8px}
 .subtitle{font-size:12px;color:var(--muted);margin:0}
@@ -34,18 +34,18 @@ table{width:100%;border-collapse:collapse;table-layout:fixed}
 thead th{background:#f5f3ed;color:#737b80;font-size:10px;font-weight:700;padding:12px 14px;text-align:right}
 thead th:first-child{width:64px;border-radius:0 9px 9px 0}
 thead th:last-child{width:175px;text-align:left;border-radius:9px 0 0 9px}
-tbody td{padding:17px 14px;border-bottom:1px solid var(--line);font-size:12px;vertical-align:middle}
+tbody td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:12px;vertical-align:middle}
 tbody tr:last-child td{border-bottom:0}
 .num{color:#a0a5a6;font-size:11px;font-weight:700}
 .amount{text-align:left;direction:rtl;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
 .amount.zero{color:#8b9295;font-weight:500}
 .status{display:inline-block;margin-right:8px;padding:3px 7px;border-radius:20px;background:#f1f1ed;color:#737b80;font-size:9px;font-weight:600;vertical-align:middle}
-.total{margin-top:24px;padding:17px 20px;background:var(--accent-soft);border:1px solid #f0dfd2;border-radius:12px;display:flex;align-items:center;justify-content:space-between}
+.total{margin-top:17px;padding:17px 20px;background:var(--accent-soft);border:1px solid #f0dfd2;border-radius:12px;display:flex;align-items:center;justify-content:space-between}
 .total-label{font-size:12px;font-weight:700}
 .total-note{font-size:9px;color:#9a8171;margin-top:3px}
 .total-value{font-size:22px;font-weight:900;color:#9e5c35;white-space:nowrap}
 .total-value small{font-size:10px;font-weight:600;margin-right:4px}
-.footer{margin-top:38px;padding-top:17px;border-top:1px dashed #d9d4c9;display:flex;justify-content:space-between;align-items:end}
+.footer{margin-top:23px;padding-top:17px;border-top:1px dashed #d9d4c9;display:flex;justify-content:space-between;align-items:end}
 .thanks{font-size:11px;font-weight:700}
 .signature{font-size:13px;font-weight:900;margin-top:5px}
 .footnote{font-size:9px;color:#a1a5a4;text-align:left;line-height:1.9}
@@ -53,15 +53,14 @@ tbody tr:last-child td{border-bottom:0}
 button{font:600 12px 'Vazirmatn',sans-serif;border:0;border-radius:10px;padding:10px 15px;background:#27323d;color:white;cursor:pointer;box-shadow:0 4px 16px #0002}
 button.secondary{background:#fffefa;color:#35404a;border:1px solid #d8d5cd}
 @media(max-width:600px){
- body{padding:0;display:block;background:var(--outer)}
- .sheet{width:100%;min-height:100svh;padding:26px 29px 24px;box-shadow:none}
- .sheet:before,.sheet:after{width:12px;background-size:12px 18px;background-image:radial-gradient(circle at 50% 9px,var(--outer) 0 4px,transparent 4.7px)}
- .hero{padding:26px 0 20px}h1{font-size:23px}
- tbody td{padding:14px 8px;font-size:11px}
- thead th{padding:10px 8px;font-size:9px}
+ body{padding:0;display:flex;min-height:100svh;align-items:center;background:var(--outer)}
+ .sheet{width:calc(100% - 20px);min-height:0;padding:18px 23px 17px;box-shadow:0 8px 24px #252d3818}
+ .sheet:before{left:10px;width:10px;background-size:10px 58px;background-image:radial-gradient(circle at 50% 6px,var(--outer) 0 4px,transparent 4.7px)}
+ .hero{padding:17px 0 14px}h1{font-size:21px}
+ thead th{padding:8px 7px;font-size:9px}
  thead th:first-child{width:40px}thead th:last-child{width:125px}
- .total{padding:14px}.total-value{font-size:18px}
- .footer{margin-top:28px}
+ .total{padding:11px 13px;margin-top:12px}.total-value{font-size:17px}
+ .footer{margin-top:16px;padding-top:12px}
  .actions{position:static;justify-content:center;padding:12px;background:var(--outer)}
 }
 @page{size:A4;margin:0}
@@ -69,7 +68,8 @@ button.secondary{background:#fffefa;color:#35404a;border:1px solid #d8d5cd}
  html,body{width:210mm;height:297mm;background:#fff}
  body{padding:0;display:block}
  .sheet{width:210mm;height:297mm;min-height:0;margin:0;padding:17mm 20mm 14mm;box-shadow:none}
- .sheet:before,.sheet:after{width:5mm;background-size:5mm 7mm;background-image:radial-gradient(circle at 50% 3.5mm,#fff 0 1.5mm,transparent 1.8mm)}
+ .sheet:before{left:5mm;width:4mm;background-size:4mm 24mm;background-image:radial-gradient(circle at 50% 2mm,#fff 0 1.5mm,transparent 1.8mm)}
+ .sheet:after{display:none}
  .actions{display:none}
 }
 </style>
