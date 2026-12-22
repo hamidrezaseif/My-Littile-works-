@@ -2,113 +2,122 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#09244b">
-<title>حمیدرضا سیف | زیر آسمان پرستاره</title>
+<meta name="theme-color" content="#101d3b">
+<title>حمیدرضا سیف | در جهان ون‌گوگ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#fff0c5;--gold:#f7ca55;--blue:#123c79;--ink:#071b39}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#09234b;color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
-#painting{position:absolute;inset:0 0 auto;width:100%;height:100vh;min-height:700px;z-index:0;display:block}
-.paint-overlay{position:absolute;inset:0 0 auto;height:100vh;min-height:700px;z-index:1;background:linear-gradient(90deg,rgba(4,20,48,.72) 0%,rgba(5,24,55,.35) 48%,rgba(4,20,48,.05) 100%),linear-gradient(0deg,rgba(4,17,39,.58),transparent 45%);pointer-events:none}
-.wrap{width:min(1180px,calc(100% - 48px));margin:auto;position:relative;z-index:2}
-.topbar{height:82px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffe7a52e}
-.signature{font-size:17px;font-weight:900;text-shadow:0 2px 12px #061630}.signature:before{content:"✦";color:var(--gold);margin-left:11px}
-.topbar a{color:#ffe6a0;text-decoration:none;font-size:12px;border-bottom:1px solid #ffe6a077;padding-bottom:5px}
-.hero{min-height:calc(100vh - 82px);display:flex;align-items:center;padding:60px 0 110px}
-.hero-copy{width:min(590px,58%);padding:34px 38px 38px 20px;background:linear-gradient(100deg,rgba(5,23,52,.68),rgba(5,23,52,.22));border-right:4px solid #f5c85b;box-shadow:20px 20px 60px #04142c22;backdrop-filter:blur(2px)}
-.kicker{color:#ffdc79;font-size:12px;font-weight:800;letter-spacing:1px}
-h1{font-size:clamp(54px,8vw,104px);line-height:1.14;margin:18px 0 22px;font-weight:900;letter-spacing:-3px;text-shadow:3px 5px 0 #071b3c,0 0 30px #06152c}
-h1 span{color:#ffd45e;display:inline-block}
-.lead{font-size:clamp(15px,1.7vw,19px);line-height:2.25;color:#fff0ca;max-width:530px;text-shadow:0 2px 8px #06152c}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.cta a{display:inline-block;text-decoration:none;padding:12px 21px;font-size:13px;font-weight:800;transition:.3s}
-.cta .primary{background:#f7cd64;color:#162c4b;box-shadow:5px 5px 0 #b87531}.cta .secondary{color:#fff0c5;border:1px solid #ffdf8c99;background:#09244b77}.cta a:hover{transform:translateY(-4px);filter:brightness(1.08)}
-.paint-note{margin-top:34px;color:#d2d9c4;font-size:10px;letter-spacing:3px;direction:ltr;text-shadow:0 2px 8px #06152c}
-.scroll{position:absolute;bottom:26px;left:0;display:flex;align-items:center;gap:12px;color:#ffe6a0;font-size:10px;letter-spacing:2px;direction:ltr}.scroll i{height:42px;width:1px;background:#f5d47c;display:block;animation:scroll 1.7s infinite}@keyframes scroll{50%{transform:scaleY(.45);transform-origin:top;opacity:.45}}
-.content{background:#f0d89b;color:#182c49;position:relative;z-index:3;box-shadow:0 -18px 55px #04152d55}
-.content:before{content:"";position:absolute;top:-20px;left:0;right:0;height:40px;background:inherit;clip-path:polygon(0 45%,8% 25%,18% 45%,28% 15%,38% 38%,48% 18%,58% 42%,68% 20%,78% 43%,88% 18%,100% 40%,100% 100%,0 100%)}
-.inner{width:min(1080px,calc(100% - 48px));margin:auto;padding:86px 0 70px}
-.section-label{font-size:11px;letter-spacing:3px;color:#93652e;direction:ltr;font-weight:900}
-h2{font-size:clamp(31px,4vw,48px);margin:12px 0 20px;color:#102d54;font-weight:900}
-.bio{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch}
-.paper{background:#fff0c8;padding:28px 30px;box-shadow:8px 9px 0 #c89e5e;position:relative}
-.paper p{margin:0;font-size:15px;line-height:2.35}
-.quote{background:#123b70;color:#ffe8a9;padding:30px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:8px 9px 0 #a9793c}
-.quote strong{font-size:clamp(21px,2.6vw,30px);line-height:1.9}.quote small{font-size:10px;letter-spacing:2px;direction:ltr}
-.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:24px}
-.skill{padding:22px 18px;background:#ffedbd;border-bottom:6px solid #28558a;min-height:190px;box-shadow:4px 5px 0 #c89e5e}
-.skill:nth-child(2){border-color:#d18d35}.skill:nth-child(3){border-color:#3b806e}.skill:nth-child(4){border-color:#a94e35}
-.skill b{font-size:19px;display:block;margin:22px 0 10px}.skill p{font-size:12px;line-height:2.1;margin:0;color:#42536a}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
-.step{border-top:3px solid #1b4b7c;padding:20px 22px;background:#e5c889}.step:nth-child(2){border-color:#c47c2c}.step:nth-child(3){border-color:#43806e}
-.step small{color:#865c2d;font-weight:900;letter-spacing:1px}.step h3{font-size:20px;margin:12px 0 7px}.step p{font-size:12px;line-height:2.1;margin:0;color:#40516a}
-.contact{margin-top:50px;padding:30px;background:#0e315e;color:#fff0c5;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:8px 9px 0 #bd843b}
-.contact h2{color:#ffdc80;font-size:clamp(23px,3vw,35px);margin:0 0 6px}.contact p{font-size:12px;color:#d9dfd0;margin:0}
-.contact a{background:#f5cd66;color:#142e50;text-decoration:none;padding:12px 18px;font-weight:900;font-size:12px;white-space:nowrap}
-footer{padding:26px 0 35px;display:flex;justify-content:space-between;gap:20px;color:#80623b;font-size:11px}
-@media(max-width:800px){.hero-copy{width:min(650px,85%);padding:28px 25px}.bio{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){#painting,.paint-overlay{height:780px;min-height:780px}.wrap{width:calc(100% - 28px)}.topbar{height:66px}.hero{min-height:714px;align-items:center;padding:35px 0 85px}.hero-copy{width:100%;padding:24px 18px 28px;background:linear-gradient(100deg,rgba(5,23,52,.78),rgba(5,23,52,.45))}h1{font-size:58px;letter-spacing:-2px}.lead{font-size:15px}.inner{width:calc(100% - 30px);padding:68px 0 45px}.skills,.steps{grid-template-columns:1fr}.skill{min-height:150px}.skill b{margin-top:12px}.contact{align-items:flex-start;flex-direction:column}.contact a{white-space:normal}footer{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){.scroll i{animation:none}.cta a{transition:none}}
+:root{--ink:#101d3b;--paper:#f2e4c2;--gold:#f2c96d;--blue:#173e73}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
+a{color:inherit}.intro{height:220vh;position:relative;background:#101d3b}.sticky-art{height:100svh;min-height:560px;position:sticky;top:0;overflow:hidden;background:#10234a}
+.art-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#10234a;will-change:opacity,transform}
+.intro:after{content:"";position:absolute;inset:0 0 auto;height:100svh;pointer-events:none;background:linear-gradient(0deg,rgba(6,16,38,.72),transparent 60%),linear-gradient(90deg,rgba(6,16,38,.2),transparent 55%)}
+.intro-copy{position:absolute;z-index:2;inset:auto 8vw 10vh 8vw;max-width:720px;opacity:0;transform:translateY(35px);will-change:opacity,transform}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:800}
+.intro-copy h1{font-size:clamp(42px,8vw,94px);line-height:1.12;margin:14px 0 18px;font-weight:900;text-shadow:0 5px 30px #0008}
+.intro-copy h1 span{color:#f6d47f}.intro-copy p{font-size:clamp(15px,1.8vw,20px);line-height:2.2;max-width:590px;color:#fff4d9}
+.scroll-hint{position:absolute;z-index:3;bottom:24px;left:7vw;direction:ltr;font-size:10px;letter-spacing:3px;color:#fff0c3;display:flex;align-items:center;gap:12px}
+.scroll-hint:before{content:"";width:34px;height:1px;background:#f2c96d}
+.art-caption{position:absolute;z-index:2;right:28px;top:28px;font-size:10px;letter-spacing:2px;direction:ltr;color:#fff8df;text-shadow:0 2px 8px #000}
+.story{position:relative;background:var(--paper);color:#1a2d49;padding:100px max(7vw,24px) 110px;z-index:4}
+.story:before{content:"";position:absolute;top:-24px;left:0;right:0;height:26px;background:var(--paper);clip-path:polygon(0 45%,12% 25%,24% 48%,38% 12%,50% 42%,62% 18%,75% 46%,88% 20%,100% 40%,100% 100%,0 100%)}
+.story-inner{width:min(1040px,100%);margin:auto}.section-tag{font-size:10px;letter-spacing:3px;color:#9b672e;font-weight:900;direction:ltr}
+.story h2{font-size:clamp(30px,4.5vw,52px);line-height:1.45;margin:12px 0 25px;color:#142e53}
+.bio-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.bio-card{background:#fff5d9;padding:28px 30px;box-shadow:8px 9px 0 #c6a66b}.bio-card p{font-size:15px;line-height:2.35;margin:0}
+.quote-card{background:#173c70;color:#ffe9b0;padding:30px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:8px 9px 0 #b98a4b}.quote-card strong{font-size:clamp(20px,2.5vw,29px);line-height:1.9}.quote-card small{font-size:10px;letter-spacing:2px;direction:ltr}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}.skill{background:#fff3d1;padding:22px 18px;min-height:175px;border-bottom:5px solid #245184;box-shadow:4px 5px 0 #d2b77e}.skill:nth-child(2){border-color:#bd7c34}.skill:nth-child(3){border-color:#43806e}.skill:nth-child(4){border-color:#a34c39}.skill b{display:block;font-size:18px;margin:18px 0 8px}.skill p{font-size:12px;line-height:2.1;color:#536176;margin:0}
+.gallery-intro{background:#101d3b;color:#f9eac9;padding:82px 7vw 50px;text-align:center}.gallery-intro h2{font-size:clamp(28px,4vw,48px);margin:10px 0}.gallery-intro p{color:#d4d9e1;line-height:2}
+.painting-chapter{height:190vh;position:relative;background:#101d3b}.painting-sticky{height:100svh;min-height:560px;position:sticky;top:0;overflow:hidden;background:#101d3b}.painting-sticky img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;will-change:opacity;}.painting-sticky:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,16,36,.82),transparent 72%);pointer-events:none}
+.chapter-copy{position:absolute;z-index:2;right:8vw;bottom:9vh;max-width:560px;opacity:0;transform:translateY(28px);will-change:opacity,transform}.chapter-copy h3{font-size:clamp(34px,6vw,66px);margin:12px 0}.chapter-copy p{font-size:15px;line-height:2.2;color:#f5e8c9}
+.skills-end{background:#e7d2a1;color:#172d4c;padding:95px 7vw}.skills-end .story-inner{max-width:1040px}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:26px}.process article{padding:22px;background:#fff0c7;border-top:4px solid #1d4c7b}.process article:nth-child(2){border-color:#c07c34}.process article:nth-child(3){border-color:#47806c}.process h3{margin:12px 0 6px}.process p{font-size:12px;line-height:2.1;color:#536176}
+.contact{margin-top:50px;padding:30px;background:#12345f;color:#fff0c9;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:8px 9px 0 #bd843b}.contact h2{color:#ffdc80;font-size:clamp(22px,3vw,34px);margin:0 0 6px}.contact p{font-size:12px;color:#d9dfd0;margin:0}.contact a{background:#f5cd66;color:#142e50;text-decoration:none;padding:12px 18px;font-weight:900;font-size:12px;white-space:nowrap}
+footer{padding:28px 0 0;color:#7d6746;font-size:11px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.bio-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:1fr}.intro-copy{inset:auto 22px 12vh 22px}.intro-copy h1{font-size:56px}.art-caption{right:16px;top:16px}.story{padding:75px 18px 80px}}
+@media(max-width:480px){.skills{grid-template-columns:1fr}.skill{min-height:0}.bio-card,.quote-card{padding:22px}.contact{align-items:flex-start;flex-direction:column}.contact a{white-space:normal}.scroll-hint{left:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<canvas id="painting" aria-label="آسمان شب نقاشی‌شده با الهام از شب پرستاره"></canvas><div class="paint-overlay"></div>
-<main>
-<div class="wrap">
-<nav class="topbar"><div class="signature">حمیدرضا سیف</div><a href="#story">ورود به داستان من ↓</a></nav>
-<header class="hero">
-<div class="hero-copy">
-<div class="kicker">زیر آسمانی که همیشه در حرکت است</div>
-<h1>من به<br><span>رشد</span> فکر می‌کنم.</h1>
-<p class="lead">بازاریابی برای من ترکیبی از نگاه تحلیلی، تخیل و ساختن است؛ پیدا کردن الگوها در میان آشفتگی‌ها و تبدیل ایده‌ها به تجربه‌ها و نتایجی که می‌شود لمسشان کرد.</p>
-<div class="cta"><a class="primary" href="#expertise">جهان کاری من ✦</a><a class="secondary" href="#story">بیشتر بخوانید</a></div>
-<div class="paint-note">A CREATIVE MIND UNDER A STARRY SKY</div>
-</div>
-<div class="scroll"><i></i> SCROLL TO EXPLORE</div>
-</header>
-</div>
-<section class="content" id="story"><div class="inner">
-<div class="section-label">01 / THE PERSON</div><h2>روایت یک ذهن کنجکاو</h2>
-<div class="bio">
-<article class="paper"><p>من حمیدرضا سیف هستم؛ فعال حوزه‌ی بازاریابی و رشد با حدود یک دهه تجربه در کسب‌وکارهای دیجیتال، تجارت الکترونیک و بازار کالاهای تندمصرف (FMCG). مسیر من از مهندسی و تفکر تحلیلی به بازاریابی، توسعه‌ی کسب‌وکار و طراحی راهکارهای داده‌محور رسیده است. به ساختن چیزهایی علاقه دارم که در عین خلاقیت، منطق روشن داشته باشند و مسئله‌ای واقعی را حل کنند.</p></article>
-<aside class="quote"><strong>«از دلِ آشوب، می‌شود الگو پیدا کرد؛ از دلِ ایده، می‌شود تغییر ساخت.»</strong><small>THE WAY I SEE THE WORLD</small></aside>
-</div>
-<div class="section-label" id="expertise" style="margin-top:58px">02 / MY CANVAS</div><h2>رنگ‌های کار من</h2>
-<div class="skills">
-<article class="skill"><span>✦ 01</span><b>استراتژی و رشد</b><p>طراحی مسیر رشد، اولویت‌بندی فرصت‌ها و تبدیل اهداف به برنامه‌ی اجرایی.</p></article>
-<article class="skill"><span>✦ 02</span><b>بازاریابی و تجربه مشتری</b><p>جذب و نگهداشت، کمپین‌های یکپارچه و بهبود تجربه در نقاط تماس مشتری.</p></article>
-<article class="skill"><span>✦ 03</span><b>داده و تحلیل</b><p>داشبورد مدیریتی، سنجش عملکرد و تبدیل داده به بینش قابل اقدام.</p></article>
-<article class="skill"><span>✦ 04</span><b>هوش مصنوعی</b><p>کاربرد AI برای بازطراحی فرایندها، اتوماسیون و افزایش بهره‌وری.</p></article>
-</div>
-<div class="section-label" style="margin-top:58px">03 / THE PROCESS</div><h2>چطور به نتیجه می‌رسم؟</h2>
-<div class="steps">
-<article class="step"><small>FIRST · OBSERVE</small><h3>با دقت نگاه می‌کنم</h3><p>مسئله، مشتری، بازار و محدودیت‌ها را پیش از ارائه‌ی راه‌حل می‌شناسم.</p></article>
-<article class="step"><small>SECOND · COMPOSE</small><h3>اجزا را کنار هم می‌گذارم</h3><p>استراتژی، فرایند، ابزار و تیم را به یک سیستم قابل اجرا تبدیل می‌کنم.</p></article>
-<article class="step"><small>THIRD · REFINE</small><h3>پیوسته بهتر می‌کنم</h3><p>نتیجه را می‌سنجم، یاد می‌گیرم و بر اساس داده مسیر را اصلاح می‌کنم.</p></article>
-</div>
-<div class="contact"><div><h2>بیایید چیزی ارزشمند بسازیم.</h2><p>برای همکاری، تبادل ایده یا گفت‌وگو درباره‌ی رشد و تحول.</p></div><a href="mailto:">شروع گفت‌وگو ↗</a></div>
-<footer><span>حمیدرضا سیف · بازاریابی، رشد و تحول دیجیتال</span><span>یک بوم دیجیتال با الهام از «شب پرستاره» ونسان ون‌گوگ</span></footer>
+<section class="intro" id="opening">
+ <div class="sticky-art">
+  <img class="art-image" id="starry" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Starry_Night.jpg?width=2400" alt="تابلوی اصلی شب پرستاره، اثر ونسان ون‌گوگ" fetchpriority="high">
+  <div class="art-caption">VINCENT VAN GOGH · THE STARRY NIGHT · 1889</div>
+  <div class="intro-copy" id="introCopy"><div class="eyebrow">A MIND THAT CONNECTS ART & STRATEGY</div><h1>از دلِ آشوب،<br><span>مسیر رشد</span> را می‌سازم.</h1><p>من حمیدرضا سیف هستم؛ بازاریابی، تحلیل و فناوری برای من سه نقطه‌ی جدا نیستند. آن‌ها را کنار هم می‌گذارم تا از ایده، راه‌حل و از راه‌حل، نتیجه بسازم.</p></div>
+  <div class="scroll-hint">SCROLL TO REVEAL THE STORY</div>
+ </div>
+</section>
+<section class="story" id="story"><div class="story-inner">
+ <div class="section-tag">01 / THE PERSON</div><h2>هر مسیر، از یک نگاه متفاوت شروع می‌شود.</h2>
+ <div class="bio-grid">
+  <article class="bio-card"><p>حدود یک دهه تجربه در بازاریابی و رشد کسب‌وکارهای دیجیتال، تجارت الکترونیک و FMCG دارم. مسیر حرفه‌ای من از مهندسی و تفکر تحلیلی به بازاریابی، توسعه کسب‌وکار و طراحی راهکارهای داده‌محور رسیده است. به ساختن سیستم‌هایی علاقه دارم که هم خلاقانه باشند و هم مسئله‌ای واقعی را حل کنند.</p></article>
+  <aside class="quote-card"><strong>«دیدن الگوها در میان پیچیدگی‌ها؛ و تبدیلشان به حرکت.»</strong><small>MY WAY OF THINKING</small></aside>
+ </div>
+ <div class="section-tag" style="margin-top:58px">02 / MY TOOLKIT</div><h2>ابزارهایی برای ساختن رشد</h2>
+ <div class="skills">
+  <article class="skill"><span>✦ 01</span><b>استراتژی و رشد</b><p>طراحی مسیر رشد، اولویت‌بندی فرصت‌ها و تبدیل اهداف به برنامه اجرایی.</p></article>
+  <article class="skill"><span>✦ 02</span><b>بازاریابی و تجربه مشتری</b><p>جذب و نگهداشت، کمپین‌های یکپارچه و بهبود تجربه در نقاط تماس مشتری.</p></article>
+  <article class="skill"><span>✦ 03</span><b>داده و تحلیل</b><p>داشبورد مدیریتی، سنجش عملکرد و تبدیل داده به بینش قابل اقدام.</p></article>
+  <article class="skill"><span>✦ 04</span><b>هوش مصنوعی</b><p>کاربرد AI برای بازطراحی فرایندها، اتوماسیون و افزایش بهره‌وری.</p></article>
+ </div>
 </div></section>
-</main>
+<section class="gallery-intro"><div class="section-tag">03 / OTHER WORLDS BY VAN GOGH</div><h2>هر بوم، یک زاویه‌ی تازه</h2><p>با ادامه‌ی اسکرول، وارد جهان‌های دیگری از ون‌گوگ می‌شویم؛ این بار خودِ تابلوها، تمام‌صفحه دیده می‌شوند.</p></section>
+<section class="painting-chapter" data-art>
+ <div class="painting-sticky">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg?width=2200" alt="کافه تراس در شب، ونسان ون‌گوگ، ۱۸۸۸" loading="lazy">
+  <div class="art-caption">CAFÉ TERRACE AT NIGHT · 1888</div>
+  <div class="chapter-copy"><div class="eyebrow">CURIOSITY / CONNECTION</div><h3>کنجکاوی، روشناییِ مسیر است.</h3><p>در بازاریابی، جزئیات کوچک می‌توانند تجربه‌ای بزرگ بسازند. باید مکث کرد، دید، پرسید و ارتباط‌هایی را پیدا کرد که در نگاه اول آشکار نیستند.</p></div>
+ </div>
+</section>
+<section class="painting-chapter" data-art>
+ <div class="painting-sticky">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Bl%C3%BChende_Mandelbaumzweige.jpeg?width=2200" alt="شکوفه‌های بادام، ونسان ون‌گوگ، ۱۸۹۰" loading="lazy">
+  <div class="art-caption">ALMOND BLOSSOM · 1890</div>
+  <div class="chapter-copy"><div class="eyebrow">GROWTH / RENEWAL</div><h3>رشد، از امکان‌های کوچک آغاز می‌شود.</h3><p>رشد پایدار با یک حرکت نمایشی اتفاق نمی‌افتد؛ با یادگیری، تکرار، اصلاح و مراقبت از جزئیاتی شکل می‌گیرد که به‌مرور اثر بزرگ می‌سازند.</p></div>
+ </div>
+</section>
+<section class="painting-chapter" data-art>
+ <div class="painting-sticky">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_A_Wheatfield%2C_with_Cypressess_%281889%29.jpg?width=2200" alt="مزرعه گندم با سروها، ونسان ون‌گوگ، ۱۸۸۹" loading="lazy">
+  <div class="art-caption">A WHEATFIELD, WITH CYPRESSES · 1889</div>
+  <div class="chapter-copy"><div class="eyebrow">FOCUS / EXECUTION</div><h3>ایده وقتی ارزش دارد که به عمل برسد.</h3><p>استراتژی بدون اجرا فقط یک تصویر ذهنی است. هدفم ساختن مسیرهایی است که از تحلیل شروع شوند، در تیم و فرایند جریان پیدا کنند و به نتیجه‌ی قابل سنجش برسند.</p></div>
+ </div>
+</section>
+<section class="skills-end"><div class="story-inner">
+ <div class="section-tag">04 / THE WAY FORWARD</div><h2>از مشاهده تا نتیجه</h2>
+ <div class="process">
+  <article><small>01 · OBSERVE</small><h3>مسئله را می‌فهمم</h3><p>مشتری، بازار، داده و محدودیت‌ها را پیش از ارائه راه‌حل بررسی می‌کنم.</p></article>
+  <article><small>02 · COMPOSE</small><h3>اجزا را به هم وصل می‌کنم</h3><p>استراتژی، فرایند، ابزار و تیم را به یک سیستم قابل اجرا تبدیل می‌کنم.</p></article>
+  <article><small>03 · REFINE</small><h3>اندازه می‌گیرم و بهتر می‌کنم</h3><p>نتیجه را می‌سنجم، یاد می‌گیرم و بر اساس شواهد مسیر را اصلاح می‌کنم.</p></article>
+ </div>
+ <div class="contact"><div><h2>بیایید چیزی ارزشمند بسازیم.</h2><p>برای همکاری، تبادل ایده یا گفت‌وگو درباره رشد و تحول.</p></div><a href="mailto:">شروع گفت‌وگو ↗</a></div>
+ <footer><span>حمیدرضا سیف · بازاریابی، رشد و تحول دیجیتال</span><span>تصاویر آثار: Wikimedia Commons · آثار ونسان ون‌گوگ</span></footer>
+</div></section>
 <script>
-(()=>{const c=document.getElementById('painting'),x=c.getContext('2d');let W,H,D,phase=0,strokes=[],stars=[];
-const palette=['#173e78','#205b91','#286d9a','#3d87a4','#e3ad45','#f4ce68','#d78d38','#102f60','#477f9c'];
-function resize(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=Math.max(innerHeight,700);if(innerWidth<560)H=780;c.width=W*D;c.height=H*D;c.style.height=H+'px';x.setTransform(D,0,0,D,0,0);strokes=[];stars=[];
-for(let i=0;i<850;i++){let band=Math.random(),yy=band*H*.78;strokes.push({x:Math.random()*W,y:yy,len:12+Math.random()*65,th:2+Math.random()*9,a:Math.random()*Math.PI*2,col:palette[Math.floor(Math.random()*palette.length)],speed:.15+Math.random()*.6,phase:Math.random()*6.28})}
-for(let i=0;i<13;i++){stars.push({x:Math.random()*W,y:Math.random()*H*.55,r:7+Math.random()*19,phase:Math.random()*6.28})}}
-function brush(px,py,len,th,ang,col,alpha=1){x.save();x.translate(px,py);x.rotate(ang);x.globalAlpha=alpha;x.fillStyle=col;x.beginPath();x.ellipse(0,0,len/2,th/2,0,0,Math.PI*2);x.fill();x.restore()}
-function sky(){let g=x.createLinearGradient(0,0,W,H*.85);g.addColorStop(0,'#102b63');g.addColorStop(.5,'#174b80');g.addColorStop(1,'#0b2d59');x.fillStyle=g;x.fillRect(0,0,W,H);
-strokes.forEach((s,i)=>{let wave=Math.sin(phase*s.speed+s.phase);let yy=s.y+wave*9;let xx=(s.x+Math.sin(phase*.3+s.phase)*12+W)%W;let ang=Math.sin(phase*.45+s.phase)*.35+Math.sin((xx/W)*7+phase*.2)*.23;brush(xx,yy,s.len,s.th,ang,s.col,.54);if(i%3===0)brush(xx+4,yy-3,s.len*.58,Math.max(1,s.th*.22),ang,'#9bc3bd',.15)});
-for(let k=0;k<5;k++){let cy=H*(.13+k*.095),cx=W*(.13+(k%2)*.22),rx=90+k*23,ry=23+k*8;x.beginPath();x.ellipse(cx,cy,rx,ry,phase*.08,0,Math.PI*2);x.strokeStyle=k%2?'#e9bd5b':'#62b4c0';x.lineWidth=5+k%3*2;x.globalAlpha=.26;x.stroke();x.globalAlpha=1}
-stars.forEach((s,i)=>{let pulse=.88+.12*Math.sin(phase*1.7+s.phase);let r=s.r*pulse;let grad=x.createRadialGradient(s.x,s.y,1,s.x,s.y,r*2.7);grad.addColorStop(0,'#fff7c9');grad.addColorStop(.16,'#ffe17c');grad.addColorStop(.55,'#e8a83c55');grad.addColorStop(1,'#e8a83c00');x.fillStyle=grad;x.beginPath();x.arc(s.x,s.y,r*2.7,0,Math.PI*2);x.fill();brush(s.x,s.y,r*2.3,3,phase*.1,'#fff0a4',.9);brush(s.x,s.y,3,r*2.3,phase*.1,'#fff0a4',.9);x.beginPath();x.arc(s.x,s.y,Math.max(3,r*.32),0,Math.PI*2);x.fillStyle='#fff8ce';x.fill()})}
-function moon(){let mx=W*.78,my=H*.19,r=Math.min(W*.075,54);for(let k=0;k<9;k++){x.beginPath();x.ellipse(mx,my,r+ k*8,r*.78+k*5,phase*.02,0,Math.PI*2);x.strokeStyle=k%2?'#f5c75d':'#e69b3c';x.globalAlpha=.14;x.lineWidth=6;x.stroke()}x.globalAlpha=1;let g=x.createRadialGradient(mx-r*.3,my-r*.3,2,mx,my,r);g.addColorStop(0,'#fff5bd');g.addColorStop(.55,'#ffdb72');g.addColorStop(1,'#e69a3b');x.fillStyle=g;x.beginPath();x.arc(mx,my,r,0,Math.PI*2);x.fill();for(let i=0;i<26;i++){let a=i*.72,rr=r*.6;brush(mx+Math.cos(a)*rr,my+Math.sin(a)*rr,12,3,a,'#fff0a0',.45)}}
-function land(){let horizon=H*.72;
-x.fillStyle='#10294c';x.beginPath();x.moveTo(0,horizon+10);for(let i=0;i<=W;i+=10)x.lineTo(i,horizon+Math.sin(i*.012+phase*.3)*12+Math.sin(i*.027)*5);x.lineTo(W,H);x.lineTo(0,H);x.closePath();x.fill();
-for(let i=0;i<85;i++){let xx=(i/85)*W,yy=horizon+15+Math.sin(i*.7)*7;brush(xx,yy,18+Math.random()*17,4,Math.sin(i)*.3,['#1c4970','#28617b','#b17b42'][i%3],.65)}
-let villageY=H*.79;for(let i=0;i<Math.ceil(W/48);i++){let bx=i*48+Math.sin(i*8)*7,bh=25+(i*17%45);x.fillStyle=['#142947','#19375a','#25415d'][i%3];x.fillRect(bx,villageY-bh,38,bh+50);x.beginPath();x.moveTo(bx-5,villageY-bh);x.lineTo(bx+19,villageY-bh-18-(i%3)*6);x.lineTo(bx+43,villageY-bh);x.fill();for(let q=0;q<2;q++){x.fillStyle='#f5bd58';x.globalAlpha=.75;x.fillRect(bx+8+q*15,villageY-bh+10,5,8)}x.globalAlpha=1}
-let cx=W*.17,base=H*.98;x.fillStyle='#102d32';x.beginPath();x.moveTo(cx-24,base);x.bezierCurveTo(cx-18,H*.74,cx-40,H*.53,cx-4,H*.35);x.bezierCurveTo(cx+4,H*.52,cx+24,H*.67,cx+18,base);x.closePath();x.fill();for(let i=0;i<40;i++){let yy=H*.39+i*H*.014,ww=8+i*.7;brush(cx+Math.sin(i*.7+phase*.1)*10,yy,ww*2,5,Math.sin(i)*.3,['#164b46','#226354','#36765b'][i%3],.8)}}
-function frame(){phase+=.012;x.clearRect(0,0,W,H);sky();moon();land();requestAnimationFrame(frame)}
-addEventListener('resize',resize);resize();frame();
+(()=> {
+ const intro=document.querySelector('.intro'), heroImg=document.getElementById('starry'), introCopy=document.getElementById('introCopy');
+ const chapters=[...document.querySelectorAll('[data-art]')];
+ const clamp=v=>Math.max(0,Math.min(1,v));
+ function update(){
+  const vh=innerHeight||800;
+  const rect=intro.getBoundingClientRect();
+  const progress=clamp((-rect.top)/(intro.offsetHeight-vh));
+  const fade=clamp((progress-.12)/.48);
+  heroImg.style.opacity=String(1-fade);
+  heroImg.style.transform='scale('+(1+progress*.035)+')';
+  introCopy.style.opacity=String(clamp((progress-.28)/.38));
+  introCopy.style.transform='translateY('+(35*(1-clamp((progress-.28)/.38)))+'px)';
+  chapters.forEach(section=>{
+   const r=section.getBoundingClientRect(), p=clamp((vh-r.top)/(section.offsetHeight));
+   const image=section.querySelector('img'), copy=section.querySelector('.chapter-copy');
+   const reveal=clamp((p-.16)/.52);
+   image.style.opacity=String(1-reveal);
+   copy.style.opacity=String(reveal);
+   copy.style.transform='translateY('+(28*(1-reveal))+'px)';
+  });
+ }
+ let ticking=false;
+ addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(()=>{update();ticking=false});ticking=true}},{passive:true});
+ addEventListener('resize',update);update();
 })();
 </script>
 </body></html>
