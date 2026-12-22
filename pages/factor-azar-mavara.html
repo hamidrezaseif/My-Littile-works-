@@ -3,110 +3,187 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9e7e1">
-<title>صورتحساب خدمات مازاد ماورا | آذر</title>
+<meta name="theme-color" content="#dfe3ea">
+<title>صورتحساب خدمات مازاد ماورا</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#fffefa;--ink:#202a35;--muted:#7d8790;--line:#e8e5dc;--accent:#b66e42;--accent-soft:#f7eee7;--outer:#dfe3e8}
+:root{
+  --canvas:#dfe3ea;--paper:#fff;--ink:#202631;--muted:#89919c;
+  --line:#e8ebef;--green:#24865c;--green-soft:#edf8f1;--soft:#f6f7f9;
+}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink)}
-body{background:var(--outer);display:flex;align-items:center;justify-content:center;min-height:100svh;padding:12px}
-.sheet{position:relative;width:min(790px,100%);min-height:0;background:var(--paper);padding:30px 58px 26px;box-shadow:0 14px 42px #252d381c;overflow:hidden}
-.sheet:before{content:"";position:absolute;top:15%;bottom:15%;left:18px;width:14px;background:radial-gradient(circle at 50% 7px,var(--outer) 0 5px,transparent 5.8px) 0 0/14px 72px repeat-y;pointer-events:none}
-.sheet:after{content:"";position:absolute;top:0;bottom:0;left:0;width:1px;background:#e9e6df}
-.topline{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:12px}
-.mark{width:42px;height:42px;border-radius:13px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:22px;font-weight:900}
-.brandname{font-size:15px;font-weight:800;letter-spacing:-.3px}
-.brandhint{font-size:10px;color:var(--muted);margin-top:2px}
-.datebox{text-align:left;direction:ltr}
-.datebox small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.5px}
-.datebox strong{font-size:14px;font-weight:800;letter-spacing:.7px}
-.hero{padding:23px 0 18px}
-.kicker{font-size:10px;color:var(--accent);font-weight:800;letter-spacing:.5px}
-h1{font-size:28px;line-height:1.45;margin:7px 0 5px;font-weight:900;letter-spacing:-.8px}
-.subtitle{font-size:12px;color:var(--muted);margin:0}
-.rule{height:3px;width:48px;background:var(--accent);border-radius:8px;margin-top:19px}
-.sectiontitle{font-size:12px;font-weight:800;margin:0 0 13px}
+body{
+  min-height:100svh;padding:22px 14px;display:flex;align-items:center;justify-content:center;
+  background:var(--canvas);
+}
+.invoice{
+  position:relative;isolation:isolate;width:min(100%,610px);
+  padding:27px 34px 31px;background:var(--paper);
+  border:1px solid rgba(255,255,255,.85);border-radius:27px;
+  box-shadow:0 22px 60px rgba(40,51,68,.16),0 3px 10px rgba(40,51,68,.05);
+}
+.invoice:before,.invoice:after{
+  content:"";position:absolute;z-index:2;top:34%;width:31px;height:52px;
+  background:var(--canvas);border-radius:50%;
+}
+.invoice:before{right:-17px}
+.invoice:after{left:-17px}
+.hero{text-align:center;padding:2px 0 22px;border-bottom:2px dashed #e7ebef}
+.doc{
+  position:relative;display:grid;place-items:center;width:55px;height:62px;
+  margin:0 auto 10px;background:#f3f5f7;border-radius:10px 10px 9px 5px;
+  color:#aab3bd;
+}
+.doc:before{content:"";position:absolute;right:0;top:0;border-top:15px solid white;border-left:15px solid transparent}
+.doc svg{width:29px;height:29px}
+.check{
+  position:absolute;bottom:-5px;left:-7px;width:25px;height:25px;border:3px solid white;
+  display:grid;place-items:center;border-radius:50%;background:var(--green);color:white;
+  font-size:13px;font-weight:900;
+}
+.date{
+  display:inline-flex;direction:ltr;align-items:center;gap:8px;
+  color:#737e8b;font-size:10px;font-weight:700;letter-spacing:.5px;margin-bottom:5px;
+}
+.date:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}
+h1{font-size:25px;line-height:1.5;font-weight:900;margin:0;color:#171e28}
+.subtitle{font-size:12px;color:var(--muted);margin-top:3px}
+.details{padding-top:20px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:0 0 11px}
+.section-head h2{font-size:12px;font-weight:800;margin:0}
+.section-head span{font-size:10px;color:#a0a7b0}
 table{width:100%;border-collapse:collapse;table-layout:fixed}
-thead th{background:#f5f3ed;color:#737b80;font-size:10px;font-weight:700;padding:12px 14px;text-align:right}
-thead th:first-child{width:64px;border-radius:0 9px 9px 0}
-thead th:last-child{width:175px;text-align:left;border-radius:9px 0 0 9px}
-tbody td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:12px;vertical-align:middle}
+thead th{
+  padding:10px 11px;background:#f4f6f8;color:#87919c;font-size:10px;
+  font-weight:700;text-align:right;
+}
+thead th:first-child{width:43px;border-radius:0 9px 9px 0}
+thead th:last-child{width:155px;text-align:left;border-radius:9px 0 0 9px}
+tbody td{padding:12px 11px;border-bottom:1px solid var(--line);font-size:11px;line-height:1.8;vertical-align:middle}
 tbody tr:last-child td{border-bottom:0}
-.num{color:#a0a5a6;font-size:11px;font-weight:700}
-.amount{text-align:left;direction:rtl;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
-.amount.zero{color:#8b9295;font-weight:500}
-.status{display:inline-block;margin-right:8px;padding:3px 7px;border-radius:20px;background:#f1f1ed;color:#737b80;font-size:9px;font-weight:600;vertical-align:middle}
-.total{margin-top:17px;padding:17px 20px;background:var(--accent-soft);border:1px solid #f0dfd2;border-radius:12px;display:flex;align-items:center;justify-content:space-between}
-.total-label{font-size:12px;font-weight:700}
-.total-note{font-size:9px;color:#9a8171;margin-top:3px}
-.total-value{font-size:22px;font-weight:900;color:#9e5c35;white-space:nowrap}
-.total-value small{font-size:10px;font-weight:600;margin-right:4px}
-.footer{margin-top:23px;padding-top:17px;border-top:1px dashed #d9d4c9;display:flex;justify-content:space-between;align-items:end}
-.thanks{font-size:11px;font-weight:700}
-.signature{font-size:13px;font-weight:900;margin-top:5px}
-.footnote{font-size:9px;color:#a1a5a4;text-align:left;line-height:1.9}
-.actions{position:fixed;bottom:18px;left:18px;display:flex;gap:8px}
-button{font:600 12px 'Vazirmatn',sans-serif;border:0;border-radius:10px;padding:10px 15px;background:#27323d;color:white;cursor:pointer;box-shadow:0 4px 16px #0002}
-button.secondary{background:#fffefa;color:#35404a;border:1px solid #d8d5cd}
-@media(max-width:600px){
- body{padding:0;display:flex;min-height:100svh;align-items:center;background:var(--outer)}
- .sheet{width:calc(100% - 20px);min-height:0;padding:18px 23px 17px;box-shadow:0 8px 24px #252d3818}
- .sheet:before{left:10px;width:10px;background-size:10px 58px;background-image:radial-gradient(circle at 50% 6px,var(--outer) 0 4px,transparent 4.7px)}
- .hero{padding:17px 0 14px}h1{font-size:21px}
- thead th{padding:8px 7px;font-size:9px}
- thead th:first-child{width:40px}thead th:last-child{width:125px}
- .total{padding:11px 13px;margin-top:12px}.total-value{font-size:17px}
- .footer{margin-top:16px;padding-top:12px}
- .actions{position:static;justify-content:center;padding:12px;background:var(--outer)}
+.num{color:#a3abb4;font-size:10px;font-weight:700}
+.amount{text-align:left;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.zero{color:#9aa2ac;font-weight:500}
+.status{
+  display:inline-block;margin-right:5px;padding:2px 7px;border-radius:20px;
+  background:#f0f2f4;color:#788391;font-size:9px;font-weight:600;white-space:nowrap;
+}
+.total{
+  margin-top:16px;padding:13px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border-radius:12px;background:var(--green-soft);border:1px solid #e2f1e7;
+}
+.total-label{font-size:12px;font-weight:800}
+.total-caption{font-size:9px;color:#82958a;margin-top:2px}
+.total-value{font-size:20px;font-weight:900;color:#176b49;white-space:nowrap}
+.total-value small{font-size:10px;font-weight:600;margin-right:3px}
+.footer{
+  margin-top:18px;padding-top:13px;border-top:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.signature-label{font-size:10px;color:#929ba5}
+.signature{font-size:12px;font-weight:800;margin-top:2px}
+.footer-note{font-size:9px;color:#a0a8b1;text-align:left}
+.bottom-punch{
+  position:absolute;z-index:2;bottom:-1px;left:21px;right:21px;height:14px;
+  background:radial-gradient(circle at 18px 14px,var(--canvas) 0 12px,transparent 12.7px) repeat-x;
+  background-size:46px 15px;pointer-events:none;
+}
+.actions{position:fixed;left:16px;bottom:14px}
+button{
+  border:1px solid rgba(255,255,255,.8);border-radius:11px;padding:9px 13px;
+  background:rgba(255,255,255,.88);color:#46515e;font:600 11px 'Vazirmatn',sans-serif;
+  box-shadow:0 5px 18px rgba(40,51,68,.10);cursor:pointer
+}
+@media(max-width:520px){
+  body{padding:12px 10px;align-items:center}
+  .invoice{padding:20px 19px 24px;border-radius:22px}
+  .invoice:before,.invoice:after{width:25px;height:42px}
+  .invoice:before{right:-14px}.invoice:after{left:-14px}
+  .hero{padding-bottom:16px}
+  .doc{width:47px;height:53px;margin-bottom:7px}
+  h1{font-size:21px}
+  .subtitle{font-size:10px}
+  .details{padding-top:15px}
+  .section-head{margin-bottom:8px}
+  thead th{padding:8px 7px;font-size:9px}
+  thead th:first-child{width:32px}
+  thead th:last-child{width:119px}
+  tbody td{padding:9px 7px;font-size:10px;line-height:1.65}
+  .num{font-size:9px}
+  .status{font-size:8px;padding:2px 5px;margin-right:3px}
+  .total{margin-top:12px;padding:10px 12px}
+  .total-label{font-size:11px}.total-value{font-size:17px}
+  .footer{margin-top:13px;padding-top:10px}
+  .actions{position:static;text-align:center;margin-top:12px}
+}
+@media(max-height:760px) and (min-width:521px){
+  body{padding:10px}
+  .invoice{padding-top:18px;padding-bottom:22px}
+  .hero{padding-bottom:14px}
+  .details{padding-top:14px}
+  tbody td{padding-top:8px;padding-bottom:8px}
+  .total{margin-top:11px;padding:10px 14px}
+  .footer{margin-top:12px;padding-top:9px}
 }
 @page{size:A4;margin:0}
 @media print{
- html,body{width:210mm;height:297mm;background:#fff}
- body{padding:0;display:block}
- .sheet{width:210mm;height:297mm;min-height:0;margin:0;padding:17mm 20mm 14mm;box-shadow:none}
- .sheet:before{left:5mm;width:4mm;background-size:4mm 24mm;background-image:radial-gradient(circle at 50% 2mm,#fff 0 1.5mm,transparent 1.8mm)}
- .sheet:after{display:none}
- .actions{display:none}
+  html,body{width:210mm;height:297mm;background:#fff}
+  body{padding:0;display:flex;align-items:center;justify-content:center}
+  .invoice{width:158mm;padding:12mm 10mm 13mm;box-shadow:none;border:0;border-radius:8mm}
+  .invoice:before,.invoice:after,.bottom-punch{background-color:#fff}
+  .actions{display:none}
+  .hero,thead th,.total{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
 <body>
-<main class="sheet">
- <header class="topline">
-  <div class="brand"><div class="mark">م</div><div><div class="brandname">ماورا</div><div class="brandhint">خدمات دیجیتال و توسعه وب</div></div></div>
-  <div class="datebox"><small>INVOICE DATE</small><strong>1405,10,01</strong></div>
- </header>
- <section class="hero">
-  <div class="kicker">صورتحساب خدمات خارج از قرارداد</div>
-  <h1>هزینه کارهای مازاد ماورا</h1>
-  <p class="subtitle">گزارش خدمات انجام‌شده و فعالیت‌های در حال انجام</p>
-  <div class="rule"></div>
- </section>
- <section>
-  <h2 class="sectiontitle">شرح خدمات</h2>
-  <table aria-label="شرح خدمات و مبالغ">
-   <thead><tr><th>ردیف</th><th>شرح فعالیت</th><th>مبلغ</th></tr></thead>
-   <tbody>
-    <tr><td class="num">۰۱</td><td>طراحی و پیاده‌سازی قالب جدید سایت</td><td class="amount">۵,۰۰۰,۰۰۰ تومان</td></tr>
-    <tr><td class="num">۰۲</td><td>طراحی و پیاده‌سازی صفحه ثبت‌نام «به سوی تحول»</td><td class="amount">۲,۰۰۰,۰۰۰ تومان</td></tr>
-    <tr><td class="num">۰۳</td><td>اصلاحات و تغییرات ظاهری سایت</td><td class="amount">۱,۰۰۰,۰۰۰ تومان</td></tr>
-    <tr><td class="num">۰۴</td><td>رفع اختلال و قطعی سایت <span class="status">کار جاری</span></td><td class="amount zero">۰ تومان</td></tr>
-   </tbody>
-  </table>
- </section>
- <section class="total">
-  <div><div class="total-label">مبلغ قابل پرداخت</div><div class="total-note">هشت میلیون تومان</div></div>
-  <div class="total-value">۸,۰۰۰,۰۰۰ <small>تومان</small></div>
- </section>
- <footer class="footer">
-  <div><div class="thanks">با احترام</div><div class="signature">حمیدرضا سیف</div></div>
-  <div class="footnote">صورتحساب خدمات و فعالیت‌های مازاد<br>ماورا · آذر ۱۴۰۵</div>
- </footer>
+<main class="invoice" aria-label="صورتحساب خدمات مازاد ماورا">
+  <header class="hero">
+    <div class="doc" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M6.5 3.5h8l4 4v13h-12a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z"/>
+        <path d="M14.5 3.5v5h5M8 13h8M8 16.5h6"/>
+      </svg>
+      <span class="check">✓</span>
+    </div>
+    <div class="date">1405,10,01</div>
+    <h1>صورتحساب خدمات مازاد ماورا</h1>
+    <div class="subtitle">گزارش خدمات انجام‌شده و فعالیت‌های در حال انجام</div>
+  </header>
+
+  <section class="details">
+    <div class="section-head">
+      <h2>شرح خدمات</h2>
+      <span>۴ مورد</span>
+    </div>
+    <table aria-label="شرح خدمات و مبالغ">
+      <thead><tr><th>ردیف</th><th>شرح فعالیت</th><th>مبلغ</th></tr></thead>
+      <tbody>
+        <tr><td class="num">۰۱</td><td>طراحی و پیاده‌سازی قالب جدید سایت</td><td class="amount">۵,۰۰۰,۰۰۰ تومان</td></tr>
+        <tr><td class="num">۰۲</td><td>طراحی و پیاده‌سازی صفحه ثبت‌نام «به سوی تحول»</td><td class="amount">۲,۰۰۰,۰۰۰ تومان</td></tr>
+        <tr><td class="num">۰۳</td><td>اصلاحات و تغییرات ظاهری سایت</td><td class="amount">۱,۰۰۰,۰۰۰ تومان</td></tr>
+        <tr><td class="num">۰۴</td><td>رفع اختلال و قطعی سایت <span class="status">کار جاری</span></td><td class="amount zero">۰ تومان</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="total">
+    <div>
+      <div class="total-label">مبلغ قابل پرداخت</div>
+      <div class="total-caption">هشت میلیون تومان</div>
+    </div>
+    <div class="total-value">۸,۰۰۰,۰۰۰ <small>تومان</small></div>
+  </section>
+
+  <footer class="footer">
+    <div><div class="signature-label">با احترام</div><div class="signature">حمیدرضا سیف</div></div>
+    <div class="footer-note">ماورا · آذر ۱۴۰۵</div>
+  </footer>
+  <div class="bottom-punch" aria-hidden="true"></div>
 </main>
-<div class="actions"><button class="secondary" onclick="window.print()">چاپ / ذخیره PDF</button></div>
+<div class="actions"><button type="button" onclick="window.print()">چاپ / ذخیره PDF</button></div>
 </body>
 </html>
