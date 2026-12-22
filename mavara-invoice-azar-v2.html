@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صورتحساب خدمات مازاد ماورا | آذر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#202733;--muted:#7c8795;--line:#e3e8ed;--paper:#fff;
+      --green:#23845b;--green-soft:#eaf7ef;--bg:#e9edf3;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100vh;padding:38px 16px 52px;
+      display:flex;justify-content:center;align-items:flex-start;
+      color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;
+      background-color:var(--bg);
+      background-image:
+        linear-gradient(rgba(130,145,165,.13) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(130,145,165,.13) 1px,transparent 1px);
+      background-size:42px 42px;
+    }
+    .invoice{
+      position:relative;width:min(100%,650px);margin:12px auto 0;
+      padding:34px 34px 40px;background:rgba(255,255,255,.96);
+      border:1px solid rgba(255,255,255,.9);border-radius:28px;
+      box-shadow:0 22px 65px rgba(35,48,67,.15);
+      overflow:visible;
+    }
+    /* Ticket-style side notches and perforated bottom edge */
+    .invoice:before,.invoice:after{
+      content:"";position:absolute;top:34%;width:34px;height:54px;
+      background:var(--bg);border-radius:50%;z-index:2;
+    }
+    .invoice:before{right:-18px}
+    .invoice:after{left:-18px}
+    .ticket-bottom{
+      position:absolute;bottom:-1px;left:22px;right:22px;height:19px;
+      background:radial-gradient(circle at 27px 19px,var(--bg) 0 18px,transparent 18.8px) repeat-x;
+      background-size:68px 20px;pointer-events:none;
+    }
+    .hero{text-align:center;padding:4px 0 25px;border-bottom:2px dashed #e2e7ec}
+    .doc-icon{
+      width:58px;height:66px;margin:0 auto 12px;position:relative;
+      display:flex;align-items:center;justify-content:center;
+      color:#aab4bf;background:#f4f6f8;border-radius:10px 10px 10px 4px;
+      box-shadow:0 3px 10px rgba(30,45,65,.06);
+    }
+    .doc-icon:before{content:"";position:absolute;top:0;right:0;border-style:solid;border-width:0 17px 17px 0;border-color:transparent #dfe5eb transparent transparent}
+    .doc-icon svg{width:30px;height:30px}
+    .check{
+      position:absolute;bottom:-5px;left:-7px;width:25px;height:25px;
+      display:grid;place-items:center;border:3px solid white;border-radius:50%;
+      background:var(--green);color:#fff;font-size:14px;font-weight:800;
+    }
+    .eyebrow{font-size:11px;color:var(--muted);margin-bottom:5px}
+    h1{font-size:25px;line-height:1.5;margin:0;font-weight:800;color:#171e28}
+    .subtitle{font-size:13px;color:#7d8793;margin-top:3px}
+    .meta{
+      display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;
+      max-width:430px;margin:22px auto 0;text-align:center;
+    }
+    .meta-item{padding:0 8px}
+    .meta-label{font-size:10px;color:#8993a0;margin-bottom:5px}
+    .meta-value{font-size:13px;font-weight:700}
+    .content{padding:25px 0 0}
+    .section-title{font-size:13px;font-weight:700;margin:0 0 13px;color:#4e5b6a}
+    table{width:100%;border-collapse:collapse;font-size:12px}
+    th{
+      padding:11px 10px;background:#f4f6f8;color:#7b8693;
+      font-size:10px;font-weight:600;text-align:right;
+    }
+    th:first-child{border-radius:0 9px 9px 0;width:48px}
+    th:last-child{border-radius:9px 0 0 9px}
+    td{padding:13px 10px;border-bottom:1px solid var(--line);line-height:1.9;vertical-align:middle}
+    td:first-child{color:#7f8995;width:48px}
+    td.amount,th.amount{text-align:left;white-space:nowrap;font-weight:700}
+    .ongoing{
+      display:inline-block;margin-right:6px;padding:2px 8px;border-radius:20px;
+      background:#f0f3f6;color:#697687;font-size:10px;font-weight:600;white-space:nowrap
+    }
+    .zero{color:#7b8693}
+    .summary{
+      width:min(100%,310px);margin:22px 0 0 auto;padding:15px 17px;
+      background:#f7f9fa;border:1px solid #e9edf1;border-radius:13px;
+    }
+    .summary-row,.summary-total{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .summary-row{font-size:11px;color:#778290}
+    .summary-total{
+      margin-top:11px;padding:11px 12px;border-radius:9px;
+      background:var(--green-soft);font-size:13px;font-weight:700;color:#26352d;
+    }
+    .summary-total strong{font-size:17px;color:#176b49;white-space:nowrap}
+    .footer{
+      display:flex;justify-content:center;align-items:center;gap:7px;
+      margin-top:24px;padding-top:17px;border-top:1px solid var(--line);
+      color:#7b8693;font-size:11px;
+    }
+    .footer strong{color:#344052;font-size:13px}
+    @media(max-width:520px){
+      body{padding:20px 12px 35px}
+      .invoice{padding:27px 17px 35px;border-radius:22px}
+      .invoice:before,.invoice:after{width:27px;height:44px}
+      .invoice:before{right:-14px}.invoice:after{left:-14px}
+      h1{font-size:21px}.meta{gap:8px;margin-top:19px}
+      .meta-value{font-size:12px}
+      .content{padding-top:22px}
+      table{font-size:10px}
+      th,td{padding:10px 6px}
+      th{font-size:9px}
+      td:first-child,th:first-child{width:34px}
+      .ongoing{font-size:9px;margin-right:3px}
+      .summary{width:100%}
+      .summary-total strong{font-size:15px}
+    }
+    @media print{
+      @page{size:A4;margin:15mm}
+      body{padding:0;background:#fff;background-image:none}
+      .invoice{width:100%;max-width:650px;margin:0 auto;border:1px solid #e5e9ed;box-shadow:none}
+      .invoice:before,.invoice:after,.ticket-bottom{background-color:#fff}
+      .hero,.summary-total,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    }
+  </style>
+</head>
+<body>
+  <main class="invoice" aria-label="صورتحساب خدمات مازاد ماورا">
+    <header class="hero">
+      <div class="doc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M7 4h7l4 4v12H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/>
+          <path d="M14 4v5h5M9 13h7M9 16h5"/>
+        </svg>
+        <span class="check">✓</span>
+      </div>
+      <div class="eyebrow">صورتحساب خدمات و فعالیت‌های خارج از قرارداد</div>
+      <h1>هزینه کارهای مازاد ماورا</h1>
+      <div class="subtitle">گزارش خدمات انجام‌شده و در حال انجام</div>
+      <div class="meta">
+        <div class="meta-item">
+          <div class="meta-label">دوره صورتحساب</div>
+          <div class="meta-value">آذر ماه</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">ارائه‌دهنده خدمات</div>
+          <div class="meta-value">حمیدرضا سیف</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="content">
+      <h2 class="section-title">شرح خدمات</h2>
+      <table>
+        <thead>
+          <tr><th>ردیف</th><th>شرح فعالیت</th><th class="amount">مبلغ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>۰۱</td><td>طراحی و پیاده‌سازی قالب جدید سایت</td><td class="amount">۵,۰۰۰,۰۰۰ تومان</td></tr>
+          <tr><td>۰۲</td><td>طراحی و پیاده‌سازی صفحه ثبت‌نام «به سوی تحول»</td><td class="amount">۲,۰۰۰,۰۰۰ تومان</td></tr>
+          <tr><td>۰۳</td><td>اصلاحات و تغییرات ظاهری سایت</td><td class="amount">۱,۰۰۰,۰۰۰ تومان</td></tr>
+          <tr><td>۰۴</td><td>رفع اختلال و قطعی سایت <span class="ongoing">کار جاری</span></td><td class="amount zero">۰ تومان</td></tr>
+        </tbody>
+      </table>
+
+      <div class="summary">
+        <div class="summary-row"><span>جمع خدمات دارای مبلغ</span><span>۸,۰۰۰,۰۰۰ تومان</span></div>
+        <div class="summary-total"><span>مبلغ قابل پرداخت</span><strong>۸,۰۰۰,۰۰۰ تومان</strong></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>با احترام</span>
+      <strong>حمیدرضا سیف</strong>
+    </footer>
+    <div class="ticket-bottom" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
